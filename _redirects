@@ -1,4 +1,0 @@
-# Send langleybarn.com (and www) to the .co.uk site, keeping the page path
-https://langleybarn.com/*      https://langleybarn.co.uk/:splat  301!
-https://www.langleybarn.com/*  https://langleybarn.co.uk/:splat  301!
-https://www.langleybarn.co.uk/* https://langleybarn.co.uk/:splat 301!
